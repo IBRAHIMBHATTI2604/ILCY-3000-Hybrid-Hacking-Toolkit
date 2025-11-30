@@ -1,0 +1,5 @@
+Approved Targets:
+- example.lab.local
+192.168.100.120:8501
+Approved By: Dr. USAMA ARSHAD
+Date: 2025-11-30
